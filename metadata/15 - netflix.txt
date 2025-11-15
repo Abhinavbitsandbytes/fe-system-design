@@ -1,0 +1,16 @@
+https://web.dev/case-studies/youtube-media-capabilities
+https://ottverse.com/structure-of-an-mpeg-dash-mpd/
+https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Setting_up_adaptive_streaming_media_sources
+https://streaminglearningcenter.com/encoding/how-netflix-pioneered-per-title-video-encoding-optimization.html
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Fnetflixtechblog.com%2Fimplementing-japanese-subtitles-on-netflix-c165fbe61989
+https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API
+https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Adding_captions_and_subtitles_to_HTML5_video
+https://webaim.org/techniques/captions/
+https://web.dev/articles/fast-playback-with-preload
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Fnetflixtechblog.com%2Fmodernizing-the-web-playback-ui-1ad2f184a5a0
+https://howvideo.works/
+https://www.mux.com/blog/the-video-startup-time-metric-explained
+https://facebookarchive.github.io/flux/docs/in-depth-overview/
+https://web.dev/case-studies/better-youtube-web-part1
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Fnetflixtechblog.com%2Fmodernizing-the-web-playback-ui-1ad2f184a5a0
+https://web.dev/articles/media-mobile-web-video-playback

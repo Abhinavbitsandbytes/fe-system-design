@@ -1,0 +1,13 @@
+https://blog.saeloun.com/2021/09/23/normalize-redux-state/
+https://engineering.fb.com/2020/05/08/web/facebook-redesign/
+https://engineering.fb.com/2020/07/30/web/facebook-com-accessibility/
+https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite
+https://blog.x.com/engineering/en_us/topics/infrastructure/2019/buildingthenewtwitter
+https://medium.com/statuscode/dissecting-twitters-redux-store-d7280b62c6b1
+https://medium.com/@paularmstrong/twitter-lite-and-high-performance-react-progressive-web-apps-at-scale-d28a00e780a3
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-part-1-62cc0c327538
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-part-2-f350c8fba0d4
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-part-3-cache-first-6f3f130b9669
+https://slack.engineering/evolving-api-pagination-at-slack/
+
+

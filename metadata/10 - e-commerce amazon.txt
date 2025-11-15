@@ -1,0 +1,14 @@
+https://web.dev/articles/rendering-on-the-web#a-rehydration-problem-one-app-for-the-price-of-two
+https://web.dev/case-studies/milliseconds-make-millions
+https://web.dev/case-studies
+https://developer.chrome.com/docs/lighthouse/seo/structured-data
+https://web.dev/learn/forms/autofill/
+https://innovation.ebayinc.com/stories/autofill-deep-dive/
+https://web.dev/learn/forms/internationalization/
+https://web.dev/learn/design/internationalization/
+https://web.dev/learn/forms/security-privacy/
+https://web.dev/case-studies/shopping-for-speed-on-ebay
+https://web.dev/case-studies/rakuten
+https://innovation.ebayinc.com/stories/speed-by-a-thousand-cuts/
+https://web.dev/case-studies/tokopedia
+https://web.dev/articles/rendering-on-the-web

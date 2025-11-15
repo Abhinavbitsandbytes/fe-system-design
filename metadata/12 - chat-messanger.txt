@@ -1,0 +1,14 @@
+https://www.greatfrontend.com/questions/quiz/describe-the-difference-between-a-cookie-sessionstorage-and-localstorage
+https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
+https://developer.mozilla.org/en-US/docs/Web/API/BroadcastChannel
+https://gist.github.com/pesterhazy/4de96193af89a6dd5ce682ce2adff49a
+https://web.dev/articles/indexeddb-best-practices-app-state
+https://ably.com/blog/websockets-vs-long-polling
+https://css-tricks.com/recreating-the-facebook-messenger-gradient-effect-with-css/
+https://slack.engineering/managing-focus-transitions-in-slack/
+https://slack.engineering/gantry-slacks-fast-booting-frontend-framework/
+https://slack.engineering/making-slack-faster-by-being-lazy-part-2/
+https://slack.engineering/service-workers-at-slack-our-quest-for-faster-boot-times-and-offline-support/
+https://medium.com/airbnb-engineering/messaging-sync-scaling-mobile-messaging-at-airbnb-659142036f06
+https://intuitiveexplanations.com/tech/messenger
+https://softwareengineeringdaily.com/2020/03/31/facebook-messenger-engineering-with-mohsen-agsen/

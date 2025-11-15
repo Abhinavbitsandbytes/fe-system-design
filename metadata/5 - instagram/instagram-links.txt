@@ -1,0 +1,7 @@
+https://developers.google.com/speed/webp
+https://instagram-engineering.com/making-instagram-com-faster-part-1-62cc0c327538
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-part-2-f350c8fba0d4
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-part-3-cache-first-6f3f130b9669
+https://medium.com/m/global-identity-2?redirectUrl=https%3A%2F%2Finstagram-engineering.com%2Fmaking-instagram-com-faster-code-size-and-execution-optimizations-part-4-57668be796a8
+https://about.instagram.com/blog/engineering/launching-instagram-messaging-on-desktop
+https://about.instagram.com/blog/engineering/crafting-an-accessible-instagram-feed

@@ -1,0 +1,7 @@
+https://workspaceupdates.googleblog.com/2021/05/Google-Docs-Canvas-Based-Rendering-Update.html?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform
+https://drive.googleblog.com/2010/09/whats-different-about-new-google-docs_22.html
+https://medium.com/coinmonks/operational-transformations-as-an-algorithm-for-automatic-conflict-resolution-3bf8920ea447
+https://operational-transformation.github.io/
+https://www.bartoszsypytkowski.com/operation-based-crdts-arrays-1/
+https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing
+https://drive.googleblog.com/2010/09/whats-different-about-new-google-docs.html

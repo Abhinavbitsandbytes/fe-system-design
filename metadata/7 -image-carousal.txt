@@ -1,0 +1,4 @@
+https://developer.mozilla.org/en-US/docs/Web/CSS/background-size
+https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type
+https://medium.com/airbnb-engineering/building-a-faster-web-experience-with-the-posttask-scheduler-276b83454e91
+https://www.patterns.dev/vanilla/virtual-lists/

@@ -1,0 +1,5 @@
+https://www.nylas.com/blog/smtp-vs.-web-api-the-best-methods-for-sending-email/
+https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol#SMTP_transport_example
+https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol
+https://www.makeuseof.com/tag/pop-vs-imap/
+https://www.namecheap.com/support/knowledgebase/article.aspx/10589/2179/how-does-email-work/
